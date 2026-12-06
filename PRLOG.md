@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - docs-add CLAUDE.md agent guidance(pr [#62])
+- ci-toolkit 8.1.1, verify commit signatures(pr [#63])
 
 ### Security
 
@@ -196,6 +197,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#57]: https://github.com/jerus-org/zola-orb/pull/57
 [#59]: https://github.com/jerus-org/zola-orb/pull/59
 [#62]: https://github.com/jerus-org/zola-orb/pull/62
+[#63]: https://github.com/jerus-org/zola-orb/pull/63
 [Unreleased]: https://github.com/jerus-org/zola-orb/compare/v1.3.2...HEAD
 [1.3.2]: https://github.com/jerus-org/zola-orb/compare/v1.3.1...v1.3.2
 [1.3.1]: https://github.com/jerus-org/zola-orb/compare/v1.3.0...v1.3.1
