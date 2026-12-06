@@ -80,9 +80,10 @@ reproduces the shell check. CI runs them as `orb-tools/lint`, `orb-tools/pack`,
 
 ## CI/CD
 
-CircleCI. Pull requests run the setup pipeline in `config.yml` and then
-`test-deploy.yml`'s `command-test`. `release.yml` (manual) calculates versions,
-waits for approval, then `toolkit/release_prlog` on `jerus-org/circleci-toolkit`
-tags the workspace; `update_prlog.yml` refreshes `PRLOG.md` after a merge to
-`main`. The toolkit version is pinned in `release.yml` and `update_prlog.yml`
-and bumped by Renovate.
+CircleCI. Pull requests run the setup pipeline in `config.yml`, which includes
+commit-signature verification, and then `test-deploy.yml`'s `command-test`.
+`release.yml` (manual) calculates versions, waits for approval, then
+`toolkit/release_prlog` on `jerus-org/circleci-toolkit` tags the workspace;
+`update_prlog.yml` refreshes `PRLOG.md` after a merge to `main`. The toolkit
+version is pinned in `config.yml`, `release.yml` and `update_prlog.yml` and
+bumped by Renovate.
