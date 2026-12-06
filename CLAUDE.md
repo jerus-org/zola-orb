@@ -45,6 +45,9 @@ src/
   lints, packs, reviews and shellchecks, then `orb-tools/continue` runs
   `.circleci/test-deploy.yml`.
 - `.yamllint` sets the YAML lint rules (maximum line length 200).
+- `pcu.toml` holds the `verify-signatures` policy. It is read from `main`, never
+  from the branch under review. Only GitHub App bot addresses go in its allow
+  list; people are trusted by being collaborators with write access.
 - Generated, never edit by hand: `PRLOG.md` (pcu).
 
 ## Development commands
@@ -81,9 +84,9 @@ reproduces the shell check. CI runs them as `orb-tools/lint`, `orb-tools/pack`,
 ## CI/CD
 
 CircleCI. Pull requests run the setup pipeline in `config.yml`, which includes
-commit-signature verification, and then `test-deploy.yml`'s `command-test`.
-`release.yml` (manual) calculates versions, waits for approval, then
-`toolkit/release_prlog` on `jerus-org/circleci-toolkit` tags the workspace;
-`update_prlog.yml` refreshes `PRLOG.md` after a merge to `main`. The toolkit
-version is pinned in `config.yml`, `release.yml` and `update_prlog.yml` and
-bumped by Renovate.
+commit-signature verification (it reads `pcu.toml` from `main`), and then
+`test-deploy.yml`'s `command-test`. `release.yml` (manual) calculates versions,
+waits for approval, then `toolkit/release_prlog` on `jerus-org/circleci-toolkit`
+tags the workspace; `update_prlog.yml` refreshes `PRLOG.md` after a merge to
+`main`. The toolkit version is pinned in `config.yml`, `release.yml` and
+`update_prlog.yml` and bumped by Renovate.
