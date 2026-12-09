@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Dependencies: update dependency toolkit to v8(pr [#58])
 - Dependencies: update dependency gen-orb-mcp to v0.2.5(pr [#57])
 - Dependencies: update dependency gen-orb-mcp to v0.2.6(pr [#59])
+- Dependencies: update dependency toolkit to v8.1.1(pr [#61])
 
 ## [1.3.2] - 2026-09-05
 
@@ -200,6 +201,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#62]: https://github.com/jerus-org/zola-orb/pull/62
 [#63]: https://github.com/jerus-org/zola-orb/pull/63
 [#64]: https://github.com/jerus-org/zola-orb/pull/64
+[#61]: https://github.com/jerus-org/zola-orb/pull/61
 [Unreleased]: https://github.com/jerus-org/zola-orb/compare/v1.3.2...HEAD
 [1.3.2]: https://github.com/jerus-org/zola-orb/compare/v1.3.1...v1.3.2
 [1.3.1]: https://github.com/jerus-org/zola-orb/compare/v1.3.0...v1.3.1
